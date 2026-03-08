@@ -1,0 +1,131 @@
+body{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: aquamarine;
+}
+
+.wrapper{
+
+    width: 420px;
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.7);
+    color: white;
+    backdrop-filter: blur(30px);
+    -webkit-backdrop-filter: blur(30px);    
+    box-shadow: 0 0 20px rgba(17, 211, 198, 0.886);
+    padding: 40px 30px;
+    border-radius: 15px;
+}
+
+.wrapper h1{
+
+    font-size: 36px;
+    text-align: center;
+}
+
+.wrapper .input-box{
+
+    position: relative;
+    width: 100%;
+    height: 100%;
+    margin: 30px 0;
+}
+
+.input-box input{
+
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    outline: none ;
+    border: 2px solid rgba(238, 238, 238, 0.653);
+    border-radius: 40px;
+    padding: 13px;
+    font-size: 16px;
+    color: white;
+    font-weight: 600;
+}
+
+.input-box input::placeholder{
+    color: white;
+    
+}
+
+.input-box .icon{
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgba(255, 255, 255, 1);
+    font-size: 20px;
+}
+
+.wrapper .remember-forget{
+    display: flex;
+    justify-content: space-between;
+    margin: -15px 0 15px;
+    font-size: 14px;
+}
+
+.remember-forget label{
+    font-size: 16px;
+}
+
+.remember-forget label input{
+    accent-color: white;
+    margin-right: 5px;
+}
+
+.remember-forget a{
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    margin-right: 5px;
+}
+
+.remember-forget a:hover{
+   text-decoration: underline;
+}
+
+.wrapper button{
+    width: 100%;
+    height: 50px;
+    background-color: #0597b5;
+    color: white;
+    font-weight: bold;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    margin-top: 8px;
+    text-align: center;
+    font-size: 20px;
+    cursor: pointer;
+    transition: .4s;
+}
+
+.wrapper .register-link{
+    margin: 20px 0px 15px;
+    font-size: 15px;
+    text-align: center;
+}   
+
+.register-link p a{
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register-link p a:hover{
+    text-decoration: underline;
+}
+
+.wrapper button:hover{
+    background-color: #0597b5;
+    color: white;
+    transition: .4s;
+    box-shadow: 0 0 20px rgba(15, 156, 185, 0.852);
+}
+
+
